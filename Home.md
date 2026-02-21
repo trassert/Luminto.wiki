@@ -1,1 +1,1 @@
-Welcome to the LumintoBot wiki!
+<img width="1920" height="329" alt="Люм ава футер" src="https://github.com/user-attachments/assets/5ba8bf1c-1265-4a1d-ba30-57be34cfcde1" />

@@ -1,1 +1,1 @@
-<img width="1920" height="329" alt="Люм ава футер" src="https://github.com/user-attachments/assets/5ba8bf1c-1265-4a1d-ba30-57be34cfcde1" />
+<img width="640" height="640" alt="Обложка" src="https://github.com/user-attachments/assets/d9478d8e-ccc7-4242-ae10-f4379b412a77" />
